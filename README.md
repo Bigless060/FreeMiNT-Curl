@@ -17,7 +17,8 @@ Native builds of modern curl and OpenSSL for Atari FreeMiNT.
 | Test | Falcon 030 | Falcon 060 |
 |---|---|---|
 | HTTP | PASS | PASS |
-| Local HTTPS TLS 1.3 | PASS | Not tested |
+| Local HTTPS TLS 1.2 | PASS | PASS |
+| Local HTTPS TLS 1.3 | PASS | PASS |
 | Public HTTPS TLS 1.2 | Connection reset | PASS |
 | Public HTTPS TLS 1.3 | Connection reset | PASS |
 
@@ -38,7 +39,7 @@ before binary publication.
 ## Project goals
 
 Modern networking tools for real Atari hardware
-and the modernization of EasyMiNT.
+and the modernization of classic EasyMiNT 1.90.
 
 ## Contributors
 
@@ -46,3 +47,17 @@ Petr Chromec, with development and diagnostic
 assistance from ChatGPT and Codex.
 
 Community testing and feedback are welcome.
+
+## Final hardware validation
+
+December 25, 2026
+
+| Protocol | Falcon 030 | Falcon 060 |
+|---|---:|---:|
+| Local TLS 1.2 | 48.730 s | 1.970 s |
+| Local TLS 1.3 | 54.665 s | 2.100 s |
+
+All four tests passed with certificate verification
+enabled and without system freezes.
+
+[Full C02-R1 validation report](docs/C02-R1-PUBLIC-EN.md)
